@@ -4,7 +4,7 @@
 
 ## 📖 About This Page
 
-This page introduces the people behind **student-notes**, a student project for sharing course summaries and study notes. Thank you to everyone who has contributed!
+This page introduces the people behind **student-notes**, a student project for sharing course summaries and study notes.
 
 ## 👥 Our Contributors
 
